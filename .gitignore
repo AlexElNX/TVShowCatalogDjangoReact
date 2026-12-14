@@ -1,0 +1,57 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+build/
+*.local
+
+# Virtual environments & Python cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# IDE & OS files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.swp
+*.sw?
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# JetBrains / IDE specific files
+/shelf/
+/workspace.xml
+/markdown.xml
+/httpRequests/
+/queries/
+/dataSources/
+/dataSources.local.xml
+
+# Django / Environment
+local_settings.py
+.env
+.env.*
+!.env.example
+/static/
+/media/
+
+# SQLite database 
+# db.sqlite3
